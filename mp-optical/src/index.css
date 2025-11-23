@@ -1,0 +1,28 @@
+/* RESET VITE DEFAULTS THAT BREAK LAYOUT */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove Vite's forced centering */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* REMOVE THESE (they break layout)
+  display: flex;
+  place-items: center;
+  */
+
+  background: #ffffff; /* you can change this */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* This prevents Vite from forcing a max width */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
